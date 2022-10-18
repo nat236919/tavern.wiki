@@ -1,0 +1,20 @@
+### ENV Example
+
+```.env
+APP_VERSION = 'v0.0.2'
+APP_TITLE = 'Tavern API'
+APP_DESCRIPTION = 'Tavern API powered by FastAPI'
+APP_URL = '127.0.0.1'
+APP_PORT = '8000'
+APP_DEBUG = True
+APP_SECRET_KEY = 'P1IEN3zTMSPhZBSwWxbpr123'
+
+MONGO_ROOT_USER = 'root'
+MONGO_ROOT_PASSWORD = 'root'
+MONGO_DATABASE = 'tavern'
+MONGO_COLLECTION = 'scrolls'
+MONGO_TICKET_COLLECTION = 'tickets'
+
+MONGOEXPRESS_LOGIN = 'devroot'
+MONGOEXPRESS_PASSWORD = 'devroot'
+```
